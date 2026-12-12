@@ -42,6 +42,15 @@ enterprise workplace reservations and floor map view/edit operations.
 - Automated customer support workflows that increased self-service adoption,
   reducing support costs by ~**$1M/year**.
 
+### Open source — Vercel Workflow (2026)
+
+Contributor to Vercel's open-source durable workflow engine
+([vercel/workflow](https://github.com/vercel/workflow)).
+
+- Merged **3 reliability fixes** so workflow executions survive temporary
+  network errors, stop cleanly when cancelled, and no longer silently lose
+  steps due to a build bug.
+
 ### Stack
 
 - **Languages:** Java, Kotlin, SQL, TypeScript / JavaScript, Python, C
