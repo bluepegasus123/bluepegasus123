@@ -4,31 +4,36 @@ Software engineer building distributed backend systems — and increasingly focu
 on developer experience, platform, and infrastructure work: the tools, pipelines,
 and services that make other engineers faster and systems more reliable.
 
-- 🔭 Currently: Member of Technical Staff @ Envoy (Oct 2025–present)
+- 🔭 Currently: Member of Technical Staff II @ Envoy (Oct 2026–present)
 - 🌱 Exploring: developer experience, platform engineering, infrastructure,
   distributed systems, operating systems, storage
 
-### What I do now — Envoy
+### What I do now — Envoy (Oct 2025–present)
 
-Primary owner of the **Reservations** service and the **Maps** service, powering
-enterprise workplace reservations and floor map view/edit operations.
+**Member of Technical Staff II** (Oct 2026–present)
 
-- Cut floor map view API P95 latency from **3s → 500ms** with service-level
-  caching, PostgreSQL indexes for common query patterns, and parallelized
-  scatter-gather requests across three backend services — supporting
-  **28.5M monthly requests**.
 - Leading the rollout of a Next.js + MapLibre floor map viewing and editing
-  frontend replacing Envoy's legacy floor map viewer/editor across live, shared,
-  and kiosk views — reaching **~9M employees** across **~87K companies**.
-  - Improved map pan, zoom, and tap frame rate on low-end kiosk displays by
-    **~17% (46 → 54 FPS)** by cutting per-frame main-thread work: rendering
-    selected markers in a lightweight overlay instead of re-sending all marker
-    data, and skipping label recomputation and re-renders unless the data
-    actually changed.
+  browser-rendered interface across different laptop, mobile, and low-end kiosk
+  devices — reaching **~9M employees** across **~87K companies**.
+  - Improved map pan, zoom, and tap frame rate on mobile and low-end kiosk
+    displays by **~17% (46 → 54 FPS)** by cutting per-frame main-thread work:
+    rendering selected markers in a lightweight overlay instead of re-sending
+    all marker data, and skipping label recomputation and re-renders unless the
+    data actually changed.
 - Led a migration of Envoy's Next.js apps to versioned static asset hosting
-  (S3 + CloudFront), so open sessions no longer break when a new version rolls
-  out. Built shared CI workflows and rolled them out across **7 repos** that
-  deploy about **200 times a month**.
+  (S3 + CloudFront). Each deploy's JS/CSS stayed available, so open sessions no
+  longer broke when a new version rolled out. Built shared CI workflows and
+  rolled them out across **7 repos** that deploy about **200 times a month**.
+
+**Member of Technical Staff** (Oct 2025–Oct 2026)
+
+- Primary owner of the **Reservations** and **Maps** platforms that power
+  employees and workplace admins to book resources in the workplace and also
+  create floor plan visualizations of their workplace.
+- Reduced floor map view API P95 latency from **3s → 500ms** by implementing
+  service-level caching, introducing PostgreSQL indexes for common query
+  patterns, and parallelizing scatter-gather requests across three backend
+  services — supporting **28.5M monthly requests**.
 
 ### Previously — DoorDash (Aug 2023–Sep 2025)
 
